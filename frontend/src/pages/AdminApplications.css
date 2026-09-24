@@ -1,0 +1,449 @@
+.admin-applications-page {
+    min-height: calc(100vh - 70px);
+    background: #f8fafc;
+    padding: 45px 20px 70px;
+}
+
+.admin-applications-container {
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+
+.admin-applications-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 25px;
+    margin-bottom: 32px;
+}
+
+.admin-applications-label {
+    margin: 0 0 8px;
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.admin-applications-header h1 {
+    margin: 0;
+    color: #0f172a;
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.admin-applications-subtitle {
+    margin: 9px 0 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.admin-application-count {
+    min-width: 130px;
+    padding: 13px 18px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 11px;
+    text-align: center;
+}
+
+.admin-application-count strong {
+    display: block;
+    color: #0f172a;
+    font-size: 24px;
+}
+
+.admin-application-count span {
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* TOOLBAR */
+
+.admin-applications-toolbar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.admin-application-search {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    padding: 0 13px;
+}
+
+.admin-application-search > span {
+    color: #64748b;
+    font-size: 20px;
+}
+
+.admin-application-search input {
+    width: 100%;
+    height: 45px;
+    border: none;
+    outline: none;
+    color: #0f172a;
+    font-size: 13px;
+    background: transparent;
+}
+
+.admin-application-status-filter {
+    width: 180px;
+    padding: 0 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    background: white;
+    color: #334155;
+    font-size: 13px;
+    outline: none;
+}
+
+.admin-application-search:focus-within,
+.admin-application-status-filter:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* RESULTS */
+
+.admin-applications-results {
+    margin: 18px 0 12px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* LIST */
+
+.admin-applications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* CARD */
+
+.admin-application-card {
+    padding: 21px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    box-shadow: 0 3px 14px rgba(15, 23, 42, 0.04);
+}
+
+.admin-application-card:hover {
+    border-color: #cbd5e1;
+}
+
+/* TOP */
+
+.admin-application-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.admin-candidate-section {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+}
+
+.admin-candidate-avatar {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #eff6ff;
+    color: #2563eb;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.admin-candidate-section h2 {
+    margin: 0;
+    color: #0f172a;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.admin-candidate-section p {
+    margin: 4px 0 0;
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* STATUS */
+
+.admin-application-status {
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 10px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.admin-application-status.applied {
+    color: #1d4ed8;
+    background: #dbeafe;
+}
+
+.admin-application-status.shortlisted {
+    color: #a16207;
+    background: #fef3c7;
+}
+
+.admin-application-status.interview {
+    color: #7c3aed;
+    background: #ede9fe;
+}
+
+.admin-application-status.selected {
+    color: #15803d;
+    background: #dcfce7;
+}
+
+.admin-application-status.rejected {
+    color: #b91c1c;
+    background: #fee2e2;
+}
+
+/* JOB DETAILS */
+
+.admin-application-job {
+    display: grid;
+    grid-template-columns: 1.7fr 1fr 1fr 1fr;
+    gap: 18px;
+    margin-top: 22px;
+    padding: 17px 0;
+    border-top: 1px solid #f1f5f9;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.admin-application-job > div {
+    min-width: 0;
+}
+
+.admin-application-job span,
+.admin-cover-letter > span {
+    display: block;
+    margin-bottom: 6px;
+    color: #94a3b8;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.admin-application-job strong {
+    display: block;
+    color: #334155;
+    font-size: 11px;
+    line-height: 1.4;
+    word-break: break-word;
+}
+
+.admin-application-job small {
+    display: block;
+    margin-top: 3px;
+    color: #94a3b8;
+    font-size: 9px;
+}
+
+.admin-job-active-text {
+    color: #15803d !important;
+}
+
+.admin-job-closed-text {
+    color: #b91c1c !important;
+}
+
+/* COVER LETTER */
+
+.admin-cover-letter {
+    margin-top: 16px;
+    padding: 14px;
+    background: #f8fafc;
+    border-radius: 9px;
+}
+
+.admin-cover-letter p {
+    margin: 0;
+    color: #475569;
+    font-size: 11px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+/* ACTIONS */
+
+.admin-application-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.admin-application-actions button {
+    min-height: 35px;
+    padding: 0 13px;
+    border-radius: 7px;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.admin-resume-btn {
+    color: #15803d;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+}
+
+.admin-resume-btn:hover {
+    background: #dcfce7;
+}
+
+.admin-view-job-btn {
+    color: #2563eb;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+}
+
+.admin-view-job-btn:hover:not(:disabled) {
+    background: #dbeafe;
+}
+
+.admin-view-job-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.admin-no-resume {
+    color: #94a3b8;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+/* EMPTY */
+
+.admin-applications-empty {
+    padding: 65px 20px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.admin-applications-empty > div {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.admin-applications-empty h2 {
+    margin: 0;
+    color: #0f172a;
+    font-size: 19px;
+}
+
+.admin-applications-empty p {
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* LOADING */
+
+.admin-applications-loading {
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #64748b;
+}
+
+.admin-applications-spinner {
+    width: 34px;
+    height: 34px;
+    margin-bottom: 15px;
+    border: 3px solid #dbeafe;
+    border-top-color: #2563eb;
+    border-radius: 50%;
+    animation: adminApplicationsSpinner 0.8s linear infinite;
+}
+
+@keyframes adminApplicationsSpinner {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .admin-application-job {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .admin-applications-page {
+        padding: 30px 14px 50px;
+    }
+
+    .admin-applications-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .admin-application-count {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .admin-applications-toolbar {
+        flex-direction: column;
+    }
+
+    .admin-application-status-filter {
+        width: 100%;
+        min-height: 45px;
+    }
+
+    .admin-application-job {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-application-top {
+        flex-direction: column;
+    }
+
+    .admin-application-status {
+        align-self: flex-start;
+    }
+}
+
+@media (max-width: 450px) {
+    .admin-application-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .admin-application-actions button {
+        width: 100%;
+    }
+}

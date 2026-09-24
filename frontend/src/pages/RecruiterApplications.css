@@ -1,0 +1,508 @@
+.recruiter-applications-page {
+    min-height: calc(100vh - 70px);
+    background: #f8fafc;
+    padding: 40px 20px 60px;
+}
+
+.recruiter-applications-container {
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.recruiter-applications-header {
+    margin-bottom: 25px;
+}
+
+.recruiter-applications-label {
+    margin: 0 0 5px;
+    color: #2563eb;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.recruiter-applications-header h1 {
+    margin: 0 0 6px;
+    color: #0f172a;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -0.4px;
+}
+
+.recruiter-applications-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* =========================
+   APPLICATION LIST
+========================= */
+
+.recruiter-applications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.recruiter-application-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 18px 20px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.05);
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.recruiter-application-card:hover {
+    transform: translateY(-1px);
+    border-color: #cbd5e1;
+    box-shadow: 0 7px 18px rgba(15, 23, 42, 0.08);
+}
+
+/* =========================
+   JOB HEADER
+========================= */
+
+.recruiter-application-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.recruiter-application-header h2 {
+    margin: 0 0 4px;
+    color: #0f172a;
+    font-size: 19px;
+    font-weight: 750;
+}
+
+.recruiter-application-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* =========================
+   STATUS BADGE
+========================= */
+
+.recruiter-application-status {
+    flex-shrink: 0;
+    padding: 6px 11px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 750;
+    text-transform: capitalize;
+    border: 1px solid transparent;
+}
+
+.status-applied {
+    background: #eff6ff;
+    color: #2563eb;
+    border-color: #bfdbfe;
+}
+
+.status-shortlisted {
+    background: #f0fdf4;
+    color: #16a34a;
+    border-color: #bbf7d0;
+}
+
+.status-interview {
+    background: #fefce8;
+    color: #ca8a04;
+    border-color: #fde68a;
+}
+
+.status-selected {
+    background: #dcfce7;
+    color: #15803d;
+    border-color: #bbf7d0;
+}
+
+.status-rejected {
+    background: #fef2f2;
+    color: #dc2626;
+    border-color: #fecaca;
+}
+
+/* =========================
+   CANDIDATE
+========================= */
+
+.candidate-section {
+    padding: 13px 0;
+}
+
+.candidate-section h3,
+.candidate-cover-letter h3 {
+    margin: 0 0 5px;
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 750;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.candidate-name {
+    margin: 0 0 3px;
+    color: #0f172a;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.candidate-email {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* =========================
+   APPLICATION INFO
+========================= */
+
+.recruiter-application-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 11px 0;
+    margin-bottom: 13px;
+    border-top: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.recruiter-application-info div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.recruiter-application-info span {
+    color: #94a3b8;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.recruiter-application-info strong {
+    color: #334155;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+/* =========================
+   COVER LETTER
+========================= */
+
+.candidate-cover-letter {
+    margin-bottom: 13px;
+    padding: 11px 13px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.candidate-cover-letter p {
+    margin: 0;
+    color: #475569;
+    font-size: 13px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+}
+
+/* =========================
+   RESUME
+========================= */
+
+.candidate-resume {
+    margin: 0;
+}
+
+.candidate-resume a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 13px;
+    background: #2563eb;
+    color: #ffffff;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 650;
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.candidate-resume a::before {
+    content: "↗";
+    font-size: 13px;
+}
+
+.candidate-resume a:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+/* =========================
+   STATUS CONTROL
+========================= */
+
+.status-control {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 13px;
+    padding-top: 13px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.status-control label {
+    color: #334155;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.status-control select {
+    min-width: 140px;
+    padding: 8px 30px 8px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 550;
+    cursor: pointer;
+    outline: none;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.status-control select:hover {
+    border-color: #94a3b8;
+}
+
+.status-control select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.status-control select:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.status-updating {
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* =========================
+   ERROR
+========================= */
+
+.recruiter-applications-error {
+    margin-bottom: 15px;
+    padding: 12px 14px;
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.status-update-error {
+    margin-bottom: 15px;
+}
+
+/* =========================
+   EMPTY STATE
+========================= */
+
+.no-recruiter-applications {
+    padding: 50px 25px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.no-recruiter-applications h2 {
+    margin: 0 0 7px;
+    color: #0f172a;
+    font-size: 21px;
+}
+
+.no-recruiter-applications p {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* =========================
+   LOADING
+========================= */
+
+.recruiter-applications-container > p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 700px) {
+    .recruiter-applications-page {
+        padding: 30px 15px 45px;
+    }
+
+    .recruiter-applications-header h1 {
+        font-size: 28px;
+    }
+
+    .recruiter-application-card {
+        padding: 16px;
+    }
+
+    .recruiter-application-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .recruiter-application-status {
+        align-self: flex-start;
+    }
+
+    .recruiter-application-info {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .status-control {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .status-control select {
+        width: 100%;
+    }
+}
+
+@media (max-width: 450px) {
+    .recruiter-applications-header h1 {
+        font-size: 25px;
+    }
+
+    .recruiter-application-header h2 {
+        font-size: 18px;
+    }
+
+    .candidate-name {
+        font-size: 16px;
+    }
+
+    .candidate-cover-letter {
+        padding: 10px 12px;
+    }
+
+    .candidate-resume a {
+        width: 100%;
+    }
+}
+/* =========================
+   APPLICATION FILTER
+========================= */
+
+.application-filter {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+}
+
+.application-filter-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.application-filter-header span {
+    color: #334155;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.application-filter-header strong {
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.application-filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.filter-btn {
+    padding: 7px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #475569;
+    font-size: 12px;
+    font-weight: 650;
+    cursor: pointer;
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.filter-btn:hover {
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+.filter-btn.active {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: #ffffff;
+}
+
+@media (max-width: 600px) {
+    .application-filter-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .application-filter-buttons {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .filter-btn {
+        width: 100%;
+    }
+}

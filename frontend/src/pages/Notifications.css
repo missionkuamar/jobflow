@@ -1,0 +1,223 @@
+.notifications-page {
+    min-height: calc(100vh - 70px);
+    background: #f8fafc;
+    padding: 40px 20px 60px;
+}
+
+.notifications-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.notifications-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.notifications-label {
+    margin: 0 0 8px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #2563eb;
+}
+
+.notifications-header h1 {
+    margin: 0;
+    font-size: 34px;
+    color: #0f172a;
+}
+
+.notifications-header p:last-child {
+    margin: 8px 0 0;
+    color: #64748b;
+    font-size: 15px;
+}
+
+.mark-all-btn {
+    border: none;
+    background: #2563eb;
+    color: #ffffff;
+    padding: 11px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    white-space: nowrap;
+}
+
+.mark-all-btn:hover {
+    background: #1d4ed8;
+}
+
+.notifications-list {
+    display: grid;
+    gap: 16px;
+}
+
+.notification-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 22px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 5px 18px rgba(15, 23, 42, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.notification-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 9px 25px rgba(15, 23, 42, 0.08);
+}
+
+.notification-card.unread {
+    border-left: 4px solid #2563eb;
+    background: #f8fbff;
+}
+
+.notification-card.read {
+    border-left: 4px solid #cbd5e1;
+}
+
+.notification-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.notification-card-header h2 {
+    margin: 0;
+    font-size: 18px;
+    color: #0f172a;
+}
+
+.unread-badge {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 4px 9px;
+    border-radius: 20px;
+    background: #dbeafe;
+    color: #1d4ed8;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.notification-message {
+    margin: 14px 0;
+    color: #475569;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.notification-job {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 12px 14px;
+    margin: 14px 0;
+    background: #f8fafc;
+    border-radius: 8px;
+}
+
+.notification-job span {
+    font-size: 11px;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.notification-job strong {
+    color: #1e293b;
+    font-size: 14px;
+}
+
+.notification-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.notification-footer small {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.mark-read-btn {
+    border: 1px solid #2563eb;
+    background: #ffffff;
+    color: #2563eb;
+    padding: 8px 13px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.mark-read-btn:hover {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.no-notifications {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 55px 30px;
+    text-align: center;
+}
+
+.notification-icon {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.no-notifications h2 {
+    margin: 0 0 8px;
+    color: #0f172a;
+}
+
+.no-notifications p {
+    margin: 0;
+    color: #64748b;
+}
+
+.notifications-loading {
+    text-align: center;
+    padding: 60px 20px;
+    color: #64748b;
+}
+
+@media (max-width: 700px) {
+    .notifications-page {
+        padding: 30px 16px 50px;
+    }
+
+    .notifications-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .notifications-header h1 {
+        font-size: 28px;
+    }
+
+    .mark-all-btn {
+        width: 100%;
+    }
+
+    .notification-footer {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .mark-read-btn {
+        width: 100%;
+    }
+}

@@ -1,0 +1,204 @@
+.home {
+    min-height: calc(100vh - 70px);
+}
+
+.hero {
+    min-height: calc(100vh - 70px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    background: #f8fafc;
+}
+
+.hero-content {
+    max-width: 780px;
+}
+
+.hero-label {
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.1;
+    margin-bottom: 24px;
+    color: #0f172a;
+}
+
+.hero h1 span {
+    color: #2563eb;
+}
+
+.hero-description {
+    max-width: 620px;
+    margin: 0 auto 35px;
+    color: #64748b;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    padding: 13px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.primary-btn {
+    background: #2563eb;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #1d4ed8;
+}
+
+.secondary-btn {
+    background: white;
+    color: #334155;
+    border: 1px solid #cbd5e1;
+}
+
+.secondary-btn:hover {
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+/* =========================
+   RECRUITER HOME
+========================= */
+
+.recruiter-home {
+    background: #f8fafc;
+}
+
+.recruiter-hero {
+    margin-bottom: 0;
+}
+
+.recruiter-actions {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 55px 20px 70px;
+}
+
+.recruiter-actions-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.recruiter-actions-header p {
+    margin: 0 0 7px;
+    color: #2563eb;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.recruiter-actions-header h2 {
+    margin: 0 0 7px;
+    color: #0f172a;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.recruiter-actions-header span {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.recruiter-action-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.recruiter-action-card {
+    display: block;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    text-decoration: none;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.recruiter-action-card:hover {
+    transform: translateY(-4px);
+    border-color: #bfdbfe;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.recruiter-action-icon {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 17px;
+    background: #eff6ff;
+    border-radius: 10px;
+    font-size: 21px;
+}
+
+.recruiter-action-card h3 {
+    margin: 0 0 8px;
+    color: #0f172a;
+    font-size: 18px;
+    font-weight: 750;
+}
+
+.recruiter-action-card p {
+    margin: 0 0 17px;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.recruiter-action-link {
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* =========================
+   RECRUITER RESPONSIVE
+========================= */
+
+@media (max-width: 800px) {
+    .recruiter-action-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .recruiter-actions {
+        padding: 40px 20px 55px;
+    }
+}
+
+@media (max-width: 500px) {
+    .recruiter-actions-header h2 {
+        font-size: 24px;
+    }
+
+    .recruiter-action-card {
+        padding: 20px;
+    }
+}
